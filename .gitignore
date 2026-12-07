@@ -22,3 +22,13 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Leak Gate: local notes, agent artifacts, secrets and backups are never tracked
+.tmp/
+.analysis/
+.env
+.env.*
+!.env.example
+*.bak
+*.orig
+*~
